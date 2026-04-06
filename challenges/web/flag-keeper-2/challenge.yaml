@@ -1,0 +1,13 @@
+apiVersion: kctf.dev/v1
+kind: Challenge
+metadata:
+  name: flag-keeper-2
+spec:
+  deployed: true
+  powDifficultySeconds: 0
+  network:
+    public: false
+  healthcheck:
+    # TIP: disable the healthcheck during development
+    enabled: false
+  image: eu.gcr.io/disorientation/flag-keeper-2-challenge:54fc4d7a502c29e31aa39a3da4b73bcc33277b58417fd9bf92aaa0b46f7a4214

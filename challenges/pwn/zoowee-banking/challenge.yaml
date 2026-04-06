@@ -1,0 +1,13 @@
+apiVersion: kctf.dev/v1
+kind: Challenge
+metadata:
+  name: zoowee-banking
+spec:
+  deployed: true
+  powDifficultySeconds: 0
+  network:
+    public: false # false
+  healthcheck:
+    # TIP: disable the healthcheck during development
+    enabled: false
+  image: eu.gcr.io/disorientation/zoowee-banking-challenge:ee88d0704b86fb30081680501b3af4f67248416b7a5e494d22bbeea5527019e8

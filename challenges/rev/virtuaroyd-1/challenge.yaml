@@ -1,0 +1,13 @@
+apiVersion: kctf.dev/v1
+kind: Challenge
+metadata:
+  name: virtuaroyd
+spec:
+  deployed: true
+  powDifficultySeconds: 0
+  network:
+    public: false
+  healthcheck:
+    # TIP: disable the healthcheck during development
+    enabled: false
+  image: eu.gcr.io/disorientation/virtuaroyd-challenge:0fb59ce6439ca90e75316891924ad8988a2717899a4e8c1931258bd4e9f77b5d

@@ -1,0 +1,13 @@
+apiVersion: kctf.dev/v1
+kind: Challenge
+metadata:
+  name: trophy-collection
+spec:
+  deployed: true
+  powDifficultySeconds: 0
+  network:
+    public: false
+  healthcheck:
+    # TIP: disable the healthcheck during development
+    enabled: false
+  image: eu.gcr.io/disorientation/trophy-collection-challenge:e0a8f85159718df5fcbd6d15e7a9f116cb2b51eca244ca985112a16664186722

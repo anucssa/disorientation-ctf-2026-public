@@ -1,0 +1,13 @@
+apiVersion: kctf.dev/v1
+kind: Challenge
+metadata:
+  name: modernisation
+spec:
+  deployed: true
+  powDifficultySeconds: 0
+  network:
+    public: false
+  healthcheck:
+    # TIP: disable the healthcheck during development
+    enabled: false
+  image: eu.gcr.io/disorientation/modernisation-challenge:3347fd0e3c66cc330bbb7a723bcb45b5a19477d52b86b2862bad7a29e18eb7ac

@@ -1,0 +1,11 @@
+[package]
+name = "sudoku"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.102"
+hex = "0.4.3"
+itertools = "0.14.0"
+rand = "0.10.0"
+sha2 = "0.10.9"

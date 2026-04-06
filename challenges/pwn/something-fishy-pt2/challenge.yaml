@@ -1,0 +1,13 @@
+apiVersion: kctf.dev/v1
+kind: Challenge
+metadata:
+  name: something-fishy-pt2
+spec:
+  deployed: true
+  powDifficultySeconds: 0
+  network:
+    public: false
+  healthcheck:
+    # TIP: disable the healthcheck during development
+    enabled: false
+  image: eu.gcr.io/disorientation/something-fishy-pt2-challenge:40d15ee7f3708814222c90aa7ed339d9a41fe47bf3d7db567aaaf4a68cad40c8

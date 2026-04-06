@@ -1,0 +1,13 @@
+apiVersion: kctf.dev/v1
+kind: Challenge
+metadata:
+  name: bad-grades-2
+spec:
+  deployed: true
+  powDifficultySeconds: 0
+  network:
+    public: false
+  healthcheck:
+    # TIP: disable the healthcheck during development
+    enabled: false
+  image: eu.gcr.io/disorientation/bad-grades-2-challenge:bd9070c85a3135cbb5b9ed8416670ded455bc3527cc13ea62bf3d8fc8c79b5f7

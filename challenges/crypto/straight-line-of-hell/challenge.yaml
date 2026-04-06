@@ -1,0 +1,13 @@
+apiVersion: kctf.dev/v1
+kind: Challenge
+metadata:
+  name: straight-line-of-hell
+spec:
+  deployed: true
+  powDifficultySeconds: 0
+  network:
+    public: false
+  healthcheck:
+    # TIP: disable the healthcheck during development
+    enabled: false
+  image: eu.gcr.io/disorientation/straight-line-of-hell-challenge:88c3235b9b2d7b57bd059e5239e467e68e65bd90047dbe17b95d510d385cf11b

@@ -1,0 +1,13 @@
+apiVersion: kctf.dev/v1
+kind: Challenge
+metadata:
+  name: the-magic-word-machine
+spec:
+  deployed: true
+  powDifficultySeconds: 0
+  network:
+    public: false
+  healthcheck:
+    # TIP: disable the healthcheck during development
+    enabled: false
+  image: eu.gcr.io/disorientation/the-magic-word-machine-challenge:47dcd50e4da878164efc5b696cb16aff1d011cf8f853ab3ad996f9f8a3c7c5e2

@@ -1,0 +1,1 @@
+Unzip and open up the world in any mc client (saves folder, polymc offline account for example), open to lan, give/setblock/gamemode creative to gain access to an ender chess then get the flag from the ender chest.

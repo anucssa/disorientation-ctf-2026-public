@@ -1,0 +1,6 @@
+/out/
+/.idea/
+bad-grades/*.class
+bad-grades/*.jar
+node_modules/
+target/

@@ -1,0 +1,28 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: ingress-flag-keeper
+spec:
+  rules:
+  - host: flag-keeper-2.chals.disorientation.cssa.club
+    http:
+      paths:
+      - path: /
+        pathType: Prefix
+        backend:
+          service:
+            name: flag-keeper-2
+            port:
+              number: 1337
+  - host: java-web-token.chals.disorientation.cssa.club
+    http:
+      paths:
+      - path: /
+        pathType: Prefix
+        backend:
+          service:
+            name: java-web-token
+            port:
+              number: 1337
+  ingressClassName: nginx
+

@@ -1,0 +1,14 @@
+apiVersion: kctf.dev/v1
+kind: Challenge
+metadata:
+  name: liquidity
+spec:
+  deployed: true
+  powDifficultySeconds: 0
+  network:
+    public: false # false
+  healthcheck:
+    # TIP: disable the healthcheck during development
+    enabled: false
+    image: eu.gcr.io/disorientation/demo-healthcheck:3f934977f881f16fcc82a8d29177efdf84abfc074c52a6eb2bcbba5a2af267dd
+  image: eu.gcr.io/disorientation/liquidity-challenge:e7229dde4af3f9742fad9770ddf872c42c0cc6581f72b96f6f09579937215d97

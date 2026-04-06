@@ -1,0 +1,1 @@
+{'cross_val_k': 5, 'training_data_path': 'training-data/{}/BraTS20_Training_{:03}{}.nii', 'labelled_batch_size': 32, 'unlabelled_batch_size': 64, 'patience': 20, 'max_epochs': 0, 'num_labelled': 8, 'cross_val_split': 3, 'dataset_seed': 0, 'weights_multiplier': 0.0, 'run_name': 'l8-b32-w0-s0-i3'}

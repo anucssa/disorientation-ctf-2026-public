@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CISA's Flag Keeping Website</title>
+  <style>
+    body { font-family: system-ui; padding: 2rem; max-width: 400px; margin: auto; }
+    input, button { width: 100%; padding: 8px; margin: 6px 0; }
+    #msg { color: red; }
+  </style>
+</head>
+<body>
+
+<input id="user" placeholder="Username">
+<input id="pass" type="password" placeholder="Password">
+<button onclick="login()">Login</button>
+
+<p id="msg"></p>
+<pre id="fileOutput"></pre>
+
+<script>
+
+  function login() {
+    
+    fetch("user.txt")
+      .then(res => res.text())
+      .then(u => {
+        fetch("password.txt")
+          .then(res => res.text())
+          .then(p => {
+            
+            auth(u, p);
+          })
+      })
+  }
+  
+  function auth(u, p){
+    if (user.value === u && pass.value === p) {
+      localStorage.setItem("loggedIn", "true");
+
+      fetch("favicon")
+        .then(res => res.text())
+        .then(data => {
+          document.getElementById("fileOutput").textContent = data;
+        })
+        .catch(err => {
+          msg.textContent = "Failed to load file";
+        });
+
+    } else {
+      msg.textContent = "Invalid username or password";
+    }
+  }
+</script>
+
+</body>
+</html>
